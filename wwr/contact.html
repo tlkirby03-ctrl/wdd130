@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Lone Star Ridge Co.</title>
+    <meta name="description" content="Get in touch with Lone Star Ridge Co. for trip reservations, general inquiries, or website feedback.">
+    <meta name="author" content="Taylor Lee Kirby">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Lone Star Ridge Co. Logo" class="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="company-info">
+            <h1>Contact Us</h1>
+            <p class="company-name">Lone Star Ridge Co.</p>
+            <address>
+                2734 Boquillas Canyon Rd<br>
+                Alpine, TX 79830
+            </address>
+            <p>Phone: <a href="tel:5125760000">(512)-576-0000</a></p>
+            <p>Email: <a href="mailto:info@lonestar.com">info@lonestar.com</a></p>
+        </section>
+        <section class="contact=grid">
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d5914.02318878077!2d-102.94393716368504!3d29.19101538248069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2smx!4v1795576213325!5m2!1sen!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-field">
+                    <label for="user-name">Name</label>
+                    <label type="text" id="user-name" placeholder="Placeholder" required></label>
+                </div>
+                <div class="form-field">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" name="user_email" placeholder="Placeholder" required>
+                </div>
+                <fieldset="form-field">
+                    <legend>Message Purpose</legend>
+
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-general" name="message_purpose" value="general-inquiry" required>
+                        <label for="purpose-general">General Inquiry</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-reservation" name="message_purpose" value="general-inquiry" required>
+                        <label for="purpose-reservation">Reservation Question</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-suggestion" name="message_purpose" value="general-inquiry" required>
+                        <label for="purpose-suggestion">Website Suggestion</label>
+                    </div>
+                    </fieldset>
+                    <div class="form-field">
+                        <label for="user-message">Message</label>
+                        <textarea id="user-message" name="user-message" rows="4" placeholder="Type here" required></textarea>
+                    </div>
+                    <div class="form-field checkbox-option">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        <label for="newsletter">Please subsribe to the monthly newsletter</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Get in Touch!</button>
+            </form>
+        </section>
+        <section class="team-section">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-grid">
+                <figure class="employee-card">
+                    <img src="images/Will.jpeg" alt="Portrait of Employee 1">
+                    <figcaption>Will Smith - Lead River Guide</figcaption>
+                </figure>
+                <figure class="employee-card">
+                    <img src="images/Travis.jpeg" alt="Portrait of Employee 2">
+                    <figcaption>Travis Gardner - Trip Coordinator</figcaption>
+                </figure>
+                <figure class="employee-card">
+                    <img src="images/Emma.jpeg" alt="Portrait of employee 3">
+                    <figcaption>Emma Walker - Safety Director</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>©2026 | Lone Star Ridge Co. | Taylor Kirby</p>
+        <nav class=" socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook Icon">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram Icon">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="Linkedin Icon">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
