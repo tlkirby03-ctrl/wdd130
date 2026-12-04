@@ -40,13 +40,13 @@
             <form class="contact-form" action="#" method="post">
                 <div class="form-field">
                     <label for="user-name">Name</label>
-                    <input type="text" id="user-name" placeholder="Placeholder" required></>
+                    <input type="text" id="user-name" name="user-name" required>
                 </div>
                 <div class="form-field">
                     <label for="user-email">Email</label>
                     <input type="email" id="user-email" name="user_email" placeholder="Placeholder" required>
                 </div>
-                <fieldset="form-field">
+                <fieldset class="form-field">
                     <legend>Message Purpose</legend>
 
                     <div class="radio-option">
@@ -61,31 +61,31 @@
                         <input type="radio" id="website-suggestion" name="message_purpose" value="website-suggestion" required>
                         <label for="website-suggestion">Website Suggestion</label>
                     </div>
-                    </fieldset>
-                    <div class="form-field">
-                        <label for="user-message">Message</label>
-                        <textarea id="user-message" name="user-message" rows="4" placeholder="Type here" required></textarea>
-                    </div>
-                    <div class="form-field checkbox-option">
-                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
-                        <label for="newsletter">Please subsribe to the monthly newsletter</label>
-                    </div>
-                    <button type="submit" class="submit-btn">Get in Touch!</button>
+                </fieldset>
+                <div class="form-field">
+                    <label for="user-message">Message</label>
+                    <textarea id="user-message" name="user-message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+                <div class="form-field checkbox-option">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subsribe to the monthly newsletter</label>
+                </div>
+                <button type="submit" class="submit-btn">Get in Touch!</button>
             </form>
         </section>
         <section class="team-section">
-            <h2>We Are Here to Serve You</h2>
+            <h2>(We Are Here to Serve You</h2>)
             <div class="team-grid">
                 <figure class="employee-card">
-                    <img src="images/will.jpeg" alt="Portrait of Employee 1">
+                    <img src="images/will.jpeg" alt="Will Smith - Lead River Guide">
                     <figcaption>Will Smith - Lead River Guide</figcaption>
                 </figure>
                 <figure class="employee-card">
-                    <img src="images/travis.jpeg" alt="Portrait of Employee 2">
+                    <img src="images/travis.jpeg" alt="Travis Gardner - Trip Coordinator">
                     <figcaption>Travis Gardner - Trip Coordinator</figcaption>
                 </figure>
                 <figure class="employee-card">
-                    <img src="images/emma.jpeg" alt="Portrait of employee 3">
+                    <img src="images/emma.jpeg" alt="Emma Walker - Safety Director">
                     <figcaption>Emma Walker - Safety Director</figcaption>
                 </figure>
             </div>
